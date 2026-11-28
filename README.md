@@ -11,7 +11,10 @@ Live: https://rajputsoru1234-code.github.io/
 npm install
 npm run dev      # development server
 npm run build    # production build in dist/
+npm run deploy   # build and publish to GitHub Pages
 ```
+
+`main` holds the source; the live site is served from the `gh-pages` branch, which `npm run deploy` rebuilds.
 
 ## Where things live
 
