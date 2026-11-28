@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07090c" />
+    <meta
+      name="description"
+      content="Sourav Kumar — Electronics & Communication Engineering portfolio. Embedded systems, IoT, PCB design and robotics projects."
+    />
+    <title>Sourav Kumar — ECE Hardware Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="is-loading">
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <!-- Preloader -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__inner">
+        <div class="loader__mark">SK</div>
+        <div class="loader__log" id="loader-log">Powering rails</div>
+        <div class="loader__bar"><span id="loader-bar"></span></div>
+        <div class="loader__pct"><span id="loader-pct">000</span> %</div>
+      </div>
+    </div>
+
+    <!-- WebGL stage -->
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- Cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true"><i></i><b></b></div>
+
+    <!-- Header -->
+    <header class="nav" id="nav">
+      <a class="nav__brand" href="#top" aria-label="Sourav Kumar — back to top">
+        <span class="nav__mark">SK</span>
+        <span class="nav__name">Sourav Kumar <em>· ECE Core</em></span>
+      </a>
+      <nav class="nav__links" aria-label="Primary navigation">
+        <a href="#about" data-nav="about">About</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#training" data-nav="training">Training</a>
+        <a href="#resume" data-nav="resume">Resume</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+      <a class="btn btn--line nav__cta" href="#contact" data-magnetic>Let’s talk</a>
+      <button class="nav__burger" id="burger" aria-label="Open navigation" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav__progress"><span id="progress"></span></div>
+    </header>
+
+    <div class="menu" id="menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#about"><small>01</small>About</a>
+        <a href="#projects"><small>02</small>Projects</a>
+        <a href="#skills"><small>03</small>Skills</a>
+        <a href="#training"><small>04</small>Training</a>
+        <a href="#resume"><small>05</small>Resume</a>
+        <a href="#contact"><small>06</small>Contact</a>
+      </nav>
+    </div>
+
+    <!-- Section rail -->
+    <aside class="rail" aria-hidden="true">
+      <span class="rail__num" id="rail-num">00</span>
+      <span class="rail__line"><i id="rail-fill"></i></span>
+      <span class="rail__label" id="rail-label">Boot</span>
+    </aside>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="section hero" id="hero" data-scene="hero" data-label="Boot">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="status" data-intro><i></i>System status: ready to deploy</p>
+            <p class="kicker" data-intro>Electronics &amp; Communication Engineering Student</p>
+            <h1 class="hero__title" aria-label="Sourav Kumar">
+              <span class="line"><span data-intro-line>Sourav</span></span>
+              <span class="line"><span data-intro-line><em>Kumar</em><b>.</b></span></span>
+            </h1>
+            <p class="hero__lede" data-intro>
+              Building physical bridges between silicon microcontrollers and real-world autonomy.
+            </p>
+            <ul class="chips" data-intro>
+              <li>Embedded Systems</li>
+              <li>IoT Architecture</li>
+              <li>PCB Design</li>
+              <li>Robotics</li>
+            </ul>
+            <div class="hero__actions" data-intro>
+              <a class="btn btn--solid" href="#projects" data-magnetic>
+                <span>Explore projects</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a class="btn btn--line" href="#resume" data-magnetic><span>View resume</span></a>
+              <a
+                class="btn btn--ghost"
+                href="https://www.linkedin.com/in/sourav-kumar-3a9108353/"
+                target="_blank"
+                rel="noreferrer"
+                ><span>LinkedIn ↗</span></a
+              >
+            </div>
+          </div>
+          <div class="hero__hud" data-intro>
+            <div class="hud">
+              <div class="hud__row"><span>Core MCU</span><b>ESP32-WROOM-32</b></div>
+              <div class="hud__row"><span>Telemetry</span><b>2.4GHz + BLE</b></div>
+              <div class="hud__row"><span>Power rail</span><b>7.4V → 3.3V</b></div>
+              <div class="hud__row"><span>Status</span><b class="ok">Prototype verified</b></div>
+            </div>
+            <p class="hud__hint">Drag to inspect the board</p>
+          </div>
+        </div>
+        <div class="wrap hero__metrics" data-intro>
+          <div class="metric"><b data-count="8" data-pad="2">00</b><span>Projects shipped</span></div>
+          <div class="metric"><b data-count="3" data-pad="2">00</b><span>Bus protocols</span></div>
+          <div class="metric"><b data-count="1" data-pad="2">00</b><span>Hardware mindset</span></div>
+          <a class="scroll-cue" href="#about" aria-label="Scroll to about"><i></i>Scroll</a>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section about" id="about" data-scene="about" data-label="About">
+        <div class="wrap split split--right">
+          <div class="split__body">
+            <p class="eyebrow" data-reveal><span>01</span>About the builder</p>
+            <h2 class="display" data-split>
+              Curious about what happens <em>below the abstraction layer.</em>
+            </h2>
+            <p class="lede" data-reveal>
+              I am a final-year Electronics &amp; Communication Engineering student at GNDEC with an obsession for low-level
+              firmware, sensor interfacing, and physical computing. From soldering breakout boards in the lab to
+              debugging timing-critical I²C / SPI buses, I build hardware that solves real problems.
+            </p>
+            <p class="body" data-reveal>
+              My goal is to become an Embedded Systems &amp; IoT Hardware Engineer designing resilient edge devices,
+              industrial automation nodes, and smart autonomous robotics with power-efficient firmware and robust PCB
+              layouts.
+            </p>
+            <div class="stats" data-reveal>
+              <div class="stat"><b>08+</b><span>Hardware prototypes built</span></div>
+              <div class="stat"><b>100%</b><span>Hands-on trace work</span></div>
+              <div class="stat"><b>03</b><span>Bus protocols in rotation</span></div>
+              <div class="stat"><b>GNDEC</b><span>B.Tech ECE program</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section projects" id="projects" data-scene="projects" data-label="Projects">
+        <div class="wrap">
+          <div class="head">
+            <div>
+              <p class="eyebrow" data-reveal><span>02</span>Selected builds</p>
+              <h2 class="display" data-split>Hardware, <em class="cy">made tangible.</em></h2>
+              <p class="body" data-reveal>
+                Strongest builds first. Every project is a record of the components, logic, and trade-offs behind the
+                finished prototype.
+              </p>
+            </div>
+            <div class="filters" id="filters" role="tablist" aria-label="Project categories" data-reveal></div>
+          </div>
+          <div class="grid" id="project-grid"></div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section skills" id="skills" data-scene="skills" data-label="Skills">
+        <div class="wrap split split--left">
+          <div class="split__body">
+            <p class="eyebrow" data-reveal><span>03</span>Engineering stack</p>
+            <h2 class="display" data-split>The <em>lab stack.</em></h2>
+            <p class="body" data-reveal>
+              Not percentage bars. Practical capabilities, grouped the way a hardware workbench actually operates —
+              layer by layer.
+            </p>
+            <div class="stack" id="skill-stack"></div>
+            <p class="nominal" data-reveal><i></i>Status: all systems nominal</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAINING -->
+      <section class="section training" id="training" data-scene="training" data-label="Training">
+        <div class="wrap split split--right">
+          <div class="split__body">
+            <p class="eyebrow" data-reveal><span>04</span>Education &amp; training</p>
+            <h2 class="display" data-split>Credentials with <em class="cy">hands-on proof.</em></h2>
+            <p class="body" data-reveal>
+              Academic foundations are strongest when they leave the classroom and reach the bench.
+            </p>
+            <ol class="timeline" id="timeline"></ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESUME -->
+      <section class="section resume" id="resume" data-scene="resume" data-label="Resume">
+        <div class="wrap resume__grid">
+          <div>
+            <p class="eyebrow" data-reveal><span>05</span>Resume file</p>
+            <h2 class="display" data-split>A technical resume for <em>the next build.</em></h2>
+            <p class="body" data-reveal>
+              Skills, projects, training and education on one page — ready to hand to a recruiter or engineering lead.
+            </p>
+            <div class="hero__actions" data-reveal>
+              <a class="btn btn--solid" href="/Sourav-Kumar-Resume.pdf" download="Sourav_Kumar_Resume.pdf" data-magnetic>
+                <span>Download resume</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14" /></svg>
+              </a>
+              <a class="btn btn--line" href="/Sourav-Kumar-Resume.pdf" target="_blank" rel="noreferrer" data-magnetic
+                ><span>Preview PDF</span></a
+              >
+            </div>
+          </div>
+          <div class="sheet-wrap" data-reveal>
+            <a class="sheet" id="sheet" href="/Sourav-Kumar-Resume.pdf" target="_blank" rel="noreferrer" data-tilt>
+              <span class="sheet__glare" aria-hidden="true"></span>
+              <div class="sheet__top">
+                <div>
+                  <p class="mono dim">Document // SK-ECE-2026</p>
+                  <h3>Sourav Kumar — Resume.pdf</h3>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+                  <path d="M14 3v5h5M9 13h6M9 17h6" />
+                </svg>
+              </div>
+              <dl class="sheet__meta">
+                <div><dt>Type</dt><dd>Technical PDF</dd></div>
+                <div><dt>Revision</dt><dd>Latest</dd></div>
+                <div><dt>Focus</dt><dd>Embedded · IoT · PCB</dd></div>
+                <div><dt>Status</dt><dd class="ok">Open to roles</dd></div>
+              </dl>
+              <p class="sheet__foot"><i></i>Final PDF uploaded // ready to review</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact" data-scene="contact" data-label="Contact">
+        <div class="wrap contact__grid">
+          <div>
+            <p class="eyebrow" data-reveal><span>06</span>Contact desk</p>
+            <h2 class="display display--xl" data-split>Initialize transmission<b class="cy">.</b></h2>
+            <p class="body" data-reveal>
+              Open to internship opportunities, firmware roles, hardware research collaborations, and robotics projects.
+            </p>
+            <div class="links" data-reveal>
+              <button class="link" id="copy-email" type="button">
+                <span class="link__k">Email dispatch</span>
+                <span class="link__v" id="email-text">rajputsoru1234@gmail.com</span>
+                <span class="link__a">Copy</span>
+              </button>
+              <a class="link" href="https://www.linkedin.com/in/sourav-kumar-3a9108353/" target="_blank" rel="noreferrer">
+                <span class="link__k">Professional network</span>
+                <span class="link__v">linkedin.com/in/sourav-kumar-3a9108353</span>
+                <span class="link__a">↗</span>
+              </a>
+              <a class="link" href="https://github.com/rajputsoru1234-code" target="_blank" rel="noreferrer">
+                <span class="link__k">Code repositories</span>
+                <span class="link__v">github.com/rajputsoru1234-code</span>
+                <span class="link__a">↗</span>
+              </a>
+            </div>
+            <p class="mono dim loc" data-reveal>GNDEC Ludhiana, Punjab, India · Remote ready</p>
+          </div>
+
+          <form class="form" id="contact-form" data-reveal>
+            <div class="form__head">
+              <p class="mono dim">Quick note dispatch</p>
+              <p class="form__title">Tell me what you are building.</p>
+            </div>
+            <div class="form__row">
+              <label class="field"
+                ><span>Sender name</span><input name="name" required autocomplete="name" placeholder="Your name"
+              /></label>
+              <label class="field"
+                ><span>Email address</span
+                ><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"
+              /></label>
+            </div>
+            <label class="field"
+              ><span>Project / inquiry topic</span><input name="topic" placeholder="Embedded role, robotics collab…"
+            /></label>
+            <label class="field"
+              ><span>Message</span
+              ><textarea name="message" rows="5" required placeholder="A few lines about the problem space…"></textarea>
+            </label>
+            <button class="btn btn--solid btn--block" type="submit" data-magnetic>
+              <span>Send message</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+            <p class="mono dim form__note">Opens your mail app with the note pre-filled.</p>
+          </form>
+        </div>
+
+        <footer class="footer wrap">
+          <div>
+            <p class="footer__brand">SK <span>//</span> Sourav Kumar</p>
+            <p class="mono dim">Designed for precision hardware engineering.</p>
+          </div>
+          <div class="footer__right">
+            <p class="status"><i></i>115200 baud // sensors nominal</p>
+            <a class="mono" href="#top">Back to top ↑</a>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <!-- Project spec dialog -->
+    <dialog class="spec" id="spec" aria-labelledby="spec-title" data-lenis-prevent>
+      <div class="spec__panel" id="spec-panel"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
